@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>BPMN-Modeler</title>
+  </head>
+  <body>
+    <header class="toolbar">
+      <h1>BPMN-Modeler</h1>
+      <div class="actions">
+        <button id="new-diagram" type="button">Neues Diagramm</button>
+        <input id="open-file" type="file" accept=".bpmn,.xml,application/xml,text/xml">
+        <label class="file-button" for="open-file">BPMN öffnen</label>
+        <button id="download-bpmn" type="button">BPMN speichern</button>
+        <button id="download-svg" type="button">SVG exportieren</button>
+      </div>
+    </header>
+    <p id="message" role="status" aria-live="polite"></p>
+    <main id="canvas" aria-label="BPMN-Diagramm"></main>
+  </body>
+</html>
